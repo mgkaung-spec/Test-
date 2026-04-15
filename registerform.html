@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styleform.css">
+    <title>Survey Form</title>
+</head>
+    
+<body>
+    <div class="container-box">
+    <h1 class="h1">Register Form</h1>
+
+    <form>
+        <div class="div1">
+        <label for="firstName">First Name:</label>
+        <input type="text" name="firstName" id="firstName" required placeholder="Enter your first name">
+        </div>
+
+        <div class="div1">
+        <label for="lastName">Last Name:</label>
+        <input type="text" name="lastName" id="lastName" required placeholder="Enter your last name">
+        </div>
+
+        <div class="div1">
+        <label for="email">Email:</label>
+        <input type="text" name="email" id="email" required placeholder="Enter your email">
+        </div>
+
+        <div class="div1">
+            <label for="birthDate">Date of Birth</label>
+            <input type="date" name="birthDate" id="birthDate">
+        </div>
+
+        <div>
+        <h3>Gender</h3>
+        <label for="male">Male</label>
+        <input type="radio" name="male" id="gender" value="male">
+        <label for="female">Female</label>
+        <input type="radio" name="female" id="gender" value="female">
+        <label for="other">Other</label>
+        <input type="radio" name="other" id="gender" value="other">
+
+        </div><br><br>
+        
+       
+        <div>
+            <button type="submit" name="submitsurveyButton" id="submitsurveyButton">Submit</button>
+        </div><br>
+        <a href="login.html" style="float: center;">Already have an account?Login here.</a>
+    </form>
+    </div>
+</body>
+</html>
